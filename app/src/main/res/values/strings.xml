@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TouchBubble FX</string>
+    <string name="app_subtitle">Efeito visual de toque global sobre qualquer app</string>
+
+    <string name="master_switch_title">Efeito de Bolha Global</string>
+    <string name="master_switch_desc_on">Ativo sobre todos os aplicativos</string>
+    <string name="master_switch_desc_off">Desativado no momento</string>
+    <string name="master_switch_desc_missing_perms">Conceda as permissões abaixo para ativar em outros apps</string>
+
+    <string name="section_permissions">Permissões necessárias</string>
+
+    <string name="perm_overlay_title">Sobrepor a outros apps</string>
+    <string name="perm_overlay_desc">Permite desenhar a animação da bolha acima da tela de qualquer aplicativo sem bloquear toques.</string>
+    <string name="perm_accessibility_title">Serviço de Acessibilidade TouchBubble FX</string>
+    <string name="perm_accessibility_desc">Usado apenas para detectar onde o dedo toca na tela. Não lê textos, senhas nem altera seus gestos.</string>
+
+    <string name="status_granted">Ativada</string>
+    <string name="status_pending">Pendente</string>
+    <string name="btn_grant">Configurar</string>
+    <string name="btn_open_settings">Abrir ajustes</string>
+
+    <string name="section_customization">Personalização em tempo real</string>
+    <string name="label_bubble_size">Tamanho da bolha</string>
+    <string name="label_animation_duration">Duração da animação</string>
+    <string name="label_initial_opacity">Opacidade inicial</string>
+
+    <string name="section_test_area">Área de teste rápido</string>
+    <string name="test_area_hint">Toque em qualquer ponto desta área para visualizar a bolha instantaneamente</string>
+
+    <string name="xiaomi_tip_title">Dica para Xiaomi HyperOS / MIUI</string>
+    <string name="xiaomi_tip_desc">Se o efeito parar em segundo plano, ative \"Início automático\" e \"Exibir janelas pop-up em segundo plano\" nas informações do app.</string>
+
+    <string name="accessibility_service_label">TouchBubble FX</string>
+    <string name="accessibility_service_description">Detecta apenas eventos de toque e clique na tela para exibir o efeito visual de bolha global. Não coleta dados, textos ou senhas, e não ativa o modo de exploração de toque.</string>
+</resources>
